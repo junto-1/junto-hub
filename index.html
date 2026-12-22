@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Junto Hub</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">junto-1</p>
+    <h1>Junto Hub</h1>
+    <p class="subtitle">Apps de Windows listas para instalar. Binarios gratis en GitHub Releases; el código fuente completo vive en Patreon.</p>
+
+    <div class="install-box">
+      <code id="install-cmd">irm https://raw.githubusercontent.com/junto-1/junto-hub/main/install.ps1 | iex</code>
+      <button class="btn btn-primary" id="copy-install" type="button">Copiar comando</button>
+    </div>
+    <p class="hint">Pégalo en PowerShell y elige las apps que quieras.</p>
+
+    <div class="hero-actions">
+      <a class="btn btn-patreon" id="patreon-link" href="#" target="_blank" rel="noopener">Fuente completa en Patreon</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="grid" id="app-grid" aria-live="polite">
+    <p class="loading" id="loading">Cargando catálogo…</p>
+  </section>
+</main>
+
+<footer>
+  <p>Junto Hub · <span id="foot-user">junto-1</span> · Los binarios son gratis; el source está en Patreon.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

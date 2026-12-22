@@ -1,0 +1,49 @@
+{
+  "patreon_url": "https://www.patreon.com/junto",
+  "github_user": "junto-1",
+  "install_script_url": "https://raw.githubusercontent.com/junto-1/junto-hub/main/install.ps1",
+  "apps": [
+    {
+      "id": "medalla",
+      "name": "Medalla",
+      "tagline": "Instant-replay clipper",
+      "description": "Graba un buffer circular continuo y guarda clips .mp4 con un atajo global: captura por hardware HEVC/H.264, audio del sistema + micrófono, overlay de webcam opcional e interfaz Medalla Studio.",
+      "version": "0.1.0",
+      "repo": "junto-1/Medalla",
+      "asset": "Medalla-v0.1.0-win64.zip",
+      "download_url": "https://github.com/junto-1/Medalla/releases/latest/download/Medalla-v0.1.0-win64.zip",
+      "exe": "Medalla/medalla-gui.exe",
+      "tags": ["juegos", "clips", "video", "rust"],
+      "platform": "Windows 10/11 x64",
+      "license_model": "Binario gratis · Source en Patreon"
+    },
+    {
+      "id": "memory-cleaner",
+      "name": "Memory Cleaner",
+      "tagline": "Optimizador de RAM",
+      "description": "Libera memoria física y virtual con un clic, limpieza automática programada (e instantánea si la RAM libre baja del 20 %) e icono en bandeja.",
+      "version": "0.1.0",
+      "repo": "junto-1/MemoryCleaner",
+      "asset": "MemoryCleaner-v0.1.0-win64.zip",
+      "download_url": "https://github.com/junto-1/MemoryCleaner/releases/latest/download/MemoryCleaner-v0.1.0-win64.zip",
+      "exe": "MemoryCleaner.exe",
+      "tags": ["sistema", "ram", "optimizador"],
+      "platform": "Windows 10/11 x64",
+      "license_model": "Binario gratis · Source en Patreon"
+    },
+    {
+      "id": "meta-interconnect",
+      "name": "MetaInterConnect",
+      "tagline": "Gafas Ray-Ban Meta <-> PC",
+      "description": "Auto-handoff de audio entre el móvil y el PC por actividad de sonido, handoff al bloquear la sesión de Windows, modo competitivo anti-HFP y bandeja + CLI.",
+      "version": "0.1.0",
+      "repo": "junto-1/MetaInterConnect",
+      "asset": "MetaInterConnect-v0.1.0-win64.zip",
+      "download_url": "https://github.com/junto-1/MetaInterConnect/releases/latest/download/MetaInterConnect-v0.1.0-win64.zip",
+      "exe": "meta-interconnect.exe",
+      "tags": ["bluetooth", "audio", "gafas", "meta"],
+      "platform": "Windows 10/11 x64",
+      "license_model": "Binario gratis · Source en Patreon"
+    }
+  ]
+}
