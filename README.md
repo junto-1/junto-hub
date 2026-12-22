@@ -60,5 +60,5 @@ Qué hace al instalar: descarga el `.zip` del `download_url` del catálogo, lo e
 
 ## Notas
 
-- Los binarios son gratis; el código fuente completo está en [Patreon](https://www.patreon.com/junto) (enlace centralizado en `catalog.json` → `patreon_url`).
+- Los binarios son gratis; el código fuente completo está en [Patreon](https://www.patreon.com/c/Junto777) (enlace centralizado en `catalog.json` → `patreon_url`).
 - El instalador no requiere admin: instala en `%LOCALAPPDATA%`.
