@@ -35,7 +35,6 @@ Qué hace al instalar: descarga el `.zip` del `download_url` del catálogo, lo e
    - `exe` es la ruta **dentro del zip extraído** hasta el ejecutable (si el zip trae carpeta propia, inclúyela, p. ej. `"Medalla/medalla-gui.exe"`).
    - `download_url` debe coincidir con el nombre del asset publicado.
 
-3. Haz commit y push — la web y el instalador lo recogen solos en la próxima carga.
 
 ## Notas
 
